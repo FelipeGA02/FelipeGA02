@@ -1,6 +1,6 @@
 # Felipe Gurgel Araújo
 
-**Engenheiro de Software Pleno na 2clix | Engenharia de Dados e IA | Python, SQL, ETL (Airflow, n8n), FastAPI, React | GCP (BigQuery, Vertex AI) e AWS**
+**Engenheiro de Software | Engenharia de Dados e IA | Python, SQL, ETL (Airflow, n8n), FastAPI, React | GCP (BigQuery) e AWS**
 
 Belo Horizonte, Minas Gerais, Brasil
 
@@ -11,7 +11,7 @@ Belo Horizonte, Minas Gerais, Brasil
 
 ## Sobre
 
-Sou Engenheiro de Software Pleno na 2clix e estudante do 8º período de Ciência da Computação no Centro Universitário Dom Helder, com conclusão prevista para dez/2026. Há mais de dois anos construo pipelines ETL, integrações de dados e APIs em Python e SQL para produtos SaaS e para o setor financeiro, além de automações com IA generativa (Vertex AI/Gemini). Quero atuar como Engenheiro de Dados ou Cientista de Dados, unindo modelagem preditiva (séries temporais, detecção de anomalias) à engenharia de dados em produção.
+Sou Engenheiro de Inteligência Artificial, com mais de quatro anos de experiência em engenharia de software e dados. Atuo em todo o ciclo de desenvolvimento de soluções de IA, desde o processamento de grandes volumes de dados até o treinamento, otimização e implantação de modelos. Trabalho com Machine Learning, Deep Learning e IA generativa, incluindo LLMs, modelos de imagem e áudio, bancos vetoriais, agentes inteligentes e automações. Meu foco é transformar dados e modelos em soluções inteligentes, integradas e escaláveis.
 
 ## Projetos em destaque
 
@@ -56,12 +56,6 @@ ETL/ELT, arquitetura medallion (bronze/silver/gold), geração de arquivos finan
 
 Isolation Forest, Regressão Logística, SARIMAX com validação walk-forward, testes estatísticos e A/B, Matplotlib e Seaborn.
 
-**IA generativa**
-
-![Vertex AI](https://img.shields.io/badge/Vertex_AI_(Gemini)-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-
-Engenharia de prompts, agentes com RAG, harness e skills para agentes de código.
-
 **Back-end e APIs**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -94,7 +88,7 @@ APIs REST, autenticação JWT, microsserviços.
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-GCP (BigQuery, Vertex AI) e AWS (S3, RDS, SES, IAM, Cognito).
+GCP (BigQuery) e AWS (S3, RDS, SES, IAM, Cognito).
 
 **BI**
 
