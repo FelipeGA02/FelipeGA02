@@ -1,6 +1,6 @@
 # Felipe Gurgel Araújo
 
-**Engenheiro de Software | Engenharia de Dados e IA | Python, SQL, ETL (Airflow, n8n), FastAPI, React | GCP (BigQuery) e AWS**
+**Engenheiro de IA | Engenharia de Dados | Python, SQL, ETL (Airflow, n8n), FastAPI, React | GCP (BigQuery) e AWS**
 
 Belo Horizonte, Minas Gerais, Brasil
 
